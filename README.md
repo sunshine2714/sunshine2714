@@ -1,8 +1,4 @@
-# Dylan
-
 ## Full Stack Software Engineer | Frontend Specialist | AI Integration
-
-📧 **Email:** dylanappleby1210@gmail.com  
 
 ---
 
